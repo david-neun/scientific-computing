@@ -2,7 +2,7 @@ using GLMakie
 using Printf
 
 # Load f(x), gradient(x), and our first calculation.
-include(joinpath(@__DIR__, "..", "01_quadratic.jl"))
+include(joinpath(@__DIR__, "01_quadratic.jl"))
 
 GLMakie.activate!()
 
