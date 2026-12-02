@@ -1,9 +1,59 @@
-using GLMakie
+# to run this file: 
+# julia -i "$HOME/Desktop/sci-com/github-repo/scientific-computing/capstone/01_quadratic_interactive.jl"
+
+using Pkg
 using Printf
 
-# Load f(x), gradient(x), and our first calculation.
-include(joinpath(@__DIR__, "01_quadratic.jl"))
+# Find files relative to this saved script.
+script_dir = @__DIR__
+objective_file = joinpath(script_dir, "01_quadratic.jl")
+environment_dir = joinpath(script_dir, "visualizations")
+project_file = joinpath(environment_dir, "Project.toml")
 
+# Check the mathematical source file before loading it.
+if !isfile(objective_file)
+    error("""
+    Cannot start: 01_quadratic.jl is missing.
+
+    Expected location:
+    $objective_file
+
+    Keep both Julia scripts directly inside capstone/.
+    """)
+end
+
+# Check the environment before activating it.
+if !isfile(project_file)
+    error("""
+    Cannot start: the plotting environment is missing.
+
+    Expected location:
+    $project_file
+
+    Restore visualizations/Project.toml from your repository.
+    """)
+end
+
+# Select the correct environment and install missing dependencies.
+try
+    Pkg.activate(environment_dir)
+    Pkg.instantiate()
+catch err
+    # Respect Ctrl+C.
+    err isa InterruptException && rethrow()
+
+    @error """
+    Could not prepare the plotting environment.
+    Read the original error below for the specific cause.
+    If a download failed, check your connection and retry.
+    """ environment=environment_dir
+
+    rethrow()
+end
+
+using GLMakie
+
+include(objective_file)
 GLMakie.activate!()
 
 # Every slider position explores one step from this same starting point.
