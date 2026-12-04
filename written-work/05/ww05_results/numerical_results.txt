@@ -1,0 +1,96 @@
+Written Work 5 | Julia 1.12.7 | tolerance=1.0e-6
+
+PROBLEM 2(b): nonlinear systems
+Case 1: n=1, b=[4.0]
+Newton | updates=6 | residual=9.414691248821e-14 | converged=true
+  x = [-1.1795090246]
+Case 2: n=1, b=[-12.0]
+Newton | updates=7 | residual=6.037126532021e-08 | converged=true
+  x = [2.00000000431]
+Case 3: n=2, b=[-3.0, -1.0]
+Newton | updates=5 | residual=3.679592524009e-07 | converged=true
+  x = [1.00000008177, -4.08905405289e-08]
+Case 4: n=2, b=[1.0, 2.0]
+Newton | updates=5 | residual=2.272404486803e-12 | converged=true
+  x = [-0.131122643748, -0.735500301522]
+Case 5: n=5, b=[1.0, -2.0, 3.0, -4.0, 5.0]
+Newton | updates=10 | residual=4.630243743975e-09 | converged=true
+  x = [-0.827144655452, 1.22019544793, -1.42996709341, 1.56374386685, -1.52133551273]
+Case 6: n=10, b=[1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0]
+Newton | updates=7 | residual=6.732324919767e-09 | converged=true
+  x = [-0.252217743974, -0.479519985358, -0.678481739744, -0.851185966846, -1.00244715514, -1.13656027711, -1.25625865856, -1.36831280814, -1.44525110303, -1.72241565938]
+
+PROBLEM 4(c): Rosenbrock, Newton and gradient descent
+Newton-Raphson | updates=2 | residual=0.000000000000e+00 | converged=true
+  x = [1, 1]
+Newton trajectory: [[0.0, 0.0], [1.0, 0.0], [1.0, 1.0]]
+GD alpha=0.0005 | updates=62060 | residual=9.998808225831e-07 | converged=true
+  x = [0.999998750649, 0.9999974963]
+GD alpha=0.001 | updates=31027 | residual=9.996426797443e-07 | converged=true
+  x = [0.999998750947, 0.999997496896]
+GD alpha=0.0015 | updates=20682 | residual=9.998037064918e-07 | converged=true
+  x = [0.999998750745, 0.999997496493]
+GD alpha=0.0018 | updates=17234 | residual=9.996605987439e-07 | converged=true
+  x = [0.999998750924, 0.999997496852]
+GD alpha=0.0019 | updates=16327 | residual=9.993333272007e-07 | converged=true
+  x = [0.999998751333, 0.999997497671]
+GD alpha=0.00195 | updates=15908 | residual=9.994691518855e-07 | converged=true
+  x = [0.999998751163, 0.999997497331]
+GD alpha=0.00199 | updates=15588 | residual=9.995458238876e-07 | converged=true
+  x = [0.999998751067, 0.999997497139]
+GD alpha=0.002 | updates=1000000 | residual=1.415275594611e+00 | converged=false
+  x = [0.997584223905, 0.99870893281]
+GD alpha=0.0021 | updates=1000000 | residual=7.600150823244e+00 | converged=false
+  x = [0.960782552766, 0.942674961426]
+GD alpha=0.0025 | updates=1000000 | residual=1.368853356787e+01 | converged=false
+  x = [0.84783152764, 0.758284266811]
+GD alpha=0.003 | updates=1000000 | residual=1.555967054392e+01 | converged=false
+  x = [0.739276605562, 0.597384422865]
+Best tested GD alpha=0.00199 | updates=15588 | residual=9.995458238876e-07 | converged=true
+  x = [0.999998751067, 0.999997497139]
+
+PROBLEM 4(d): theoretical step size
+Hessian at minimum: [802.0 -400.0; -400.0 200.0]
+Eigenvalues: [0.3993607674876314, 1001.6006392325123]
+Condition number: 2508.009601277454
+Optimal local quadratic alpha = 0.00199600798403194
+GD theoretical alpha | updates=15541 | residual=9.995922756190e-07 | converged=true
+  x = [0.999998751009, 0.999997497022]
+Iteration difference (tested - theoretical): 47
+
+PROBLEM 5: Optim.jl Adam and BFGS
+Optim version: 2.3.2
+Adam alpha=0.0005 | updates=6024 | residual=9.971259687777e-07 | converged=true
+  x = [0.999999458309, 0.999998916402]
+  Optim.converged = true
+Adam alpha=0.001 | updates=3844 | residual=9.931895951082e-07 | converged=true
+  x = [0.999999584579, 0.999999164598]
+  Optim.converged = true
+Adam alpha=0.002 | updates=2145 | residual=9.789011812874e-07 | converged=true
+  x = [0.999998892182, 0.999997781274]
+  Optim.converged = true
+Adam alpha=0.003 | updates=1496 | residual=8.699138298596e-07 | converged=true
+  x = [0.999998933855, 0.999997863362]
+  Optim.converged = true
+Adam alpha=0.005 | updates=949 | residual=9.839572642379e-07 | converged=true
+  x = [0.999999283785, 0.999998566449]
+  Optim.converged = true
+Adam alpha=0.01 | updates=1554 | residual=9.917610732657e-07 | converged=true
+  x = [0.999998809751, 0.999997614544]
+  Optim.converged = true
+Adam alpha=0.02 | updates=1577 | residual=9.954997715056e-07 | converged=true
+  x = [0.999998770263, 0.99999753555]
+  Optim.converged = true
+Adam alpha=0.03 | updates=1870 | residual=9.773738041119e-07 | converged=true
+  x = [0.999998663373, 0.999997321861]
+  Optim.converged = true
+Adam alpha=0.05 | updates=1559 | residual=9.973284864628e-07 | converged=true
+  x = [0.999998791707, 0.999997578429]
+  Optim.converged = true
+Best Adam alpha=0.005 | updates=949 | residual=9.839572642379e-07 | converged=true
+  x = [0.999999283785, 0.999998566449]
+BFGS | updates=20 | residual=2.926834676915e-07 | converged=true
+  x = [1.00000000805, 1.00000001542]
+  Optim.converged = true
+
+Use the final residual and iteration counts above for your submission.
