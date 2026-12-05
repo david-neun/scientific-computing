@@ -1,0 +1,29 @@
+Same quadratic, starting point [2,1], Euclidean gradient tolerance 1e-6:
+method                 updates   f calls   g calls     norm(grad)         status
+Fixed alpha=0.1            138       139       139   9.693850e-07      converged
+GD + Armijo                 37       113        38   7.173894e-07      converged
+GD + strong Wolfe           37       113        38   7.173894e-07      converged
+BFGS + strong Wolfe          4         8         5   1.666077e-08      converged
+
+BFGS trajectory (k counts completed point updates):
+  k           x1           x2          f(x)    norm(grad)
+  0     2.000000     1.000000  6.500000e+00  9.219544e+00
+  1     1.750000    -0.125000  1.601562e+00  2.080415e+00
+  2    -0.077188     0.001906  2.995301e-03  7.907041e-02
+  3     0.000002     0.000002  2.899119e-11  2.241742e-05
+  4    -0.000000    -0.000000  1.549615e-17  1.666077e-08
+
+The first step is shared with GD because H0=I.
+s = [-0.25, -1.125]; y = [-0.25, -10.125]; s'y = 11.453125
+H1 (inverse-Hessian approximation) = [1.043418 -0.001072; -0.001072 0.111138]
+Secant residual norm(H1*y-s): 1.159e-15
+Next GD direction:   [-1.75, 1.125]
+Next BFGS direction: [-1.827187509887602, 0.12690586444166924]
+Matrix updates: 4; skipped: 0; resets: 0
+Final point: [-4.10707510640177e-10, -1.8506338186123449e-9]
+
+Additional nonlinear check: 2D Rosenbrock from [-1.2,1].
+BFGS: updates=34; norm(grad)=6.149654e-08; f=1.893207e-18; status=converged
+Final point: [0.9999999999820666, 0.999999999826551]
+This small demonstration is not the final extended-Rosenbrock benchmark.
+Iterations alone do not measure runtime; full BFGS stores an n by n matrix.

@@ -1,0 +1,35 @@
+Same quadratic, [2,1], strong Wolfe search and Euclidean gradient tolerance 1e-6:
+Shared line-search cap alpha_max = 1024.0
+method                    updates   f calls   g calls     norm(grad)         status
+GD + Wolfe                     37       113        38   7.173894e-07      converged
+Full BFGS                       4         8         5   1.666077e-08      converged
+L-BFGS m=1                     13        21        14   9.519185e-07      converged
+L-BFGS m=5                      9        13        10   1.145951e-07      converged
+L-BFGS m=20, base=I             4         8         5   1.666077e-08      converged
+
+Default L-BFGS uses a curvature-scaled base gamma*I.
+The identity-base check keeps all pairs and should closely match full BFGS.
+m=1: inserted pairs=13; retained=1; peak retained=1; skipped=0; resets=0
+m=5: inserted pairs=9; retained=5; peak retained=5; skipped=0; resets=0
+Final point for m=5: [2.1306430959695467e-8, -1.2510769798835166e-8]
+
+One-pair two-loop calculation after the shared first step:
+s = [-0.25, -1.125]; y = [-0.25, -10.125]
+rho = 0.087312415; gamma = 0.111652704; a = 0.072305593; beta = 0.034472777
+After backward loop q = [1.7680763983628922, -0.39290586630286495]
+After base scaling r = [0.19741051028179743, -0.043869002284843875]
+After forward loop H*g = [0.18795230609218969, -0.08643092113807876]
+New direction p = -H*g = [-0.18795230609218969, 0.08643092113807876]
+
+Nonlinear check: 2D Rosenbrock from [-1.2,1], same tolerance:
+Full BFGS                      34        55        36   6.149654e-08      converged
+L-BFGS m=5                     35        65        47   7.305023e-08      converged
+L-BFGS final point: [1.0000000079799993, 1.000000015829355]
+L-BFGS retained 5 pairs after 35 updates.
+Largest accepted L-BFGS multiplier: 256.0
+
+Illustrative storage calculation, not an allocation or peak-memory measurement:
+n=10000, m=10: one dense Float64 matrix = 800.0 MB; s/y vectors = 1.6 MB.
+This excludes rho, vector headers, workspace, callbacks and teaching history.
+Use store_history=false for both solvers in the upcoming memory experiments.
+Tiny examples do not determine the best m; the condition-number study comes next.
