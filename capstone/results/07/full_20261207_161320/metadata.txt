@@ -1,0 +1,29 @@
+Capstone experiment suite 07
+Started UTC: 2026-12-07T16:13:21.014
+Julia: 1.12.7; machine: arm64-apple-darwin25.5.0; CPU: apple-m3
+Julia threads: 1; BLAS threads: 1
+BLAS: LBTConfig([ILP64] libopenblas64_.dylib)
+Profile: full; planned problem/method cases: 105
+Settings: (tol = 1.0e-6, maxiter = 20000, repeats = 3, seed = 2026, alpha0 = 1.0, alpha_max = 1024.0, growth = 2.0, c1 = 0.0001, c2 = 0.9, max_bracket = 20, max_zoom = 50, curvature_tol = 1.0e-12)
+L-BFGS scaling=:curvature; store_history=false for every solver.
+One full unmeasured warm-up per case; GC before each measured repetition.
+Times include GC during solve; exclude setup, verification and output.
+Verification f/g evaluations are outside reported solver call counts.
+curvature_state_bytes = summarysize(H) or summarysize(L-BFGS history); GD=0.
+allocated_bytes = cumulative allocated bytes during a solve, NOT peak memory.
+No peak-process-memory measurement is made.
+Known minimum check: gradient <= tol, objective gap <= 1e-8, point error Inf <= 1e-4.
+Quadratics use a matrix-free Householder rotation; lambda_min=1, lambda_max=kappa.
+Rosenbrock is the CHAINED sum over i=1:n-1; kappa is unspecified (NaN).
+
+Source SHA-256 hashes:
+02_gradient_descent.jl df27c2a9dc69dcc01b122ae9e38f9cf1a7e25259bb01dc20c435ac76a645565d
+03_line_search.jl 81f31f2b9aeb44dc21242893001e6ce37d5b5e4b8c8086a346d27080a75973e6
+03_gradient_descent_linesearch.jl 8ea2642a452298a26dace72459945636fda5237f8a09ba292b66713e707f13d1
+04_wolfe_line_search.jl d1f2eb97377f91fe6184c0e312b77bb99831a1d986ee3d34f7a49bbb91c0e3b6
+04_gradient_descent_wolfe.jl 94d2f222be950844a97f8ac086f47ed6fa6c13a431527fd43b0b19dcebe096a8
+05_bfgs.jl 0214f68a4cf91c553e2146c58b285ee91c23c1220b0cbd81e711231650532af5
+06_lbfgs.jl 55a0719afdd376194d8e90168232f6169ca65e200b5e3c243666432c126a475d
+07_benchmark_problems.jl 5f821735da4f1c66ed1a45409f21ac6dfd43d5afd5f590ea8fcd89ac3aab5cf4
+07_run_experiments.jl cc3e62ad32d6ad6e5543b5d07e93af8ac1535c7c2ffc2b3807c98ddc282b38f1
+07_plot_results.jl 7d03ba07e70c2da0c248c4f6ef488647c24d3858271f35ccdca60f9629491ec6

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700">
+<rect width="1120" height="700" fill="white"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#20262B">
+<text x="90" y="40" font-size="25" font-weight="bold">Quadratic: Objective evaluations versus condition number</text>
+<text x="90" y="70" font-size="15" fill="#53616C">n=20; same start, tolerance and line-search settings across methods</text>
+<line x1="128.03571428571428" y1="110" x2="128.03571428571428" y2="565" stroke="#EDF0F2"/>
+<text x="128.03571428571428" y="590" font-size="13" text-anchor="middle">1</text>
+<line x1="339.3452380952381" y1="110" x2="339.3452380952381" y2="565" stroke="#EDF0F2"/>
+<text x="339.3452380952381" y="590" font-size="13" text-anchor="middle">10</text>
+<line x1="550.6547619047619" y1="110" x2="550.6547619047619" y2="565" stroke="#EDF0F2"/>
+<text x="550.6547619047619" y="590" font-size="13" text-anchor="middle">100</text>
+<line x1="761.9642857142857" y1="110" x2="761.9642857142857" y2="565" stroke="#EDF0F2"/>
+<text x="761.9642857142857" y="590" font-size="13" text-anchor="middle">1000</text>
+<line x1="90" y1="554.4266379641218" x2="800" y2="554.4266379641218" stroke="#E1E5E8"/>
+<text x="80" y="558.4266379641218" font-size="13" text-anchor="end">1</text>
+<line x1="90" y1="463.59414610404167" x2="800" y2="463.59414610404167" stroke="#E1E5E8"/>
+<text x="80" y="467.59414610404167" font-size="13" text-anchor="end">10</text>
+<line x1="90" y1="372.7616542439615" x2="800" y2="372.7616542439615" stroke="#E1E5E8"/>
+<text x="80" y="376.7616542439615" font-size="13" text-anchor="end">100</text>
+<line x1="90" y1="281.92916238388136" x2="800" y2="281.92916238388136" stroke="#E1E5E8"/>
+<text x="80" y="285.92916238388136" font-size="13" text-anchor="end">1000</text>
+<line x1="90" y1="191.09667052380115" x2="800" y2="191.09667052380115" stroke="#E1E5E8"/>
+<text x="80" y="195.09667052380115" font-size="13" text-anchor="end">10000</text>
+<path d="M90 110 V565 H800" fill="none" stroke="#56616A"/>
+<text x="445" y="625" text-anchor="middle" font-size="17">Condition number kappa (log scale)</text>
+<text transform="translate(24 337) rotate(-90)" text-anchor="middle" font-size="17">Objective evaluations (log scale)</text>
+<circle cx="128.03571428571428" cy="527.0833333333334" r="4.5" fill="#687B91"/>
+<line x1="128.03571428571428" y1="527.0833333333334" x2="339.3452380952381" y2="356.5047321358128" stroke="#687B91" stroke-width="2.4"/>
+<circle cx="339.3452380952381" cy="356.5047321358128" r="4.5" fill="#687B91"/>
+<line x1="339.3452380952381" y1="356.5047321358128" x2="550.6547619047619" y2="230.1265397735495" stroke="#687B91" stroke-width="2.4"/>
+<circle cx="550.6547619047619" cy="230.1265397735495" r="4.5" fill="#687B91"/>
+<path d="M756.9642857142857 142.91666666666669 L766.9642857142857 152.91666666666669 M756.9642857142857 152.91666666666669 L766.9642857142857 142.91666666666669" stroke="#687B91" stroke-width="2.5"/>
+<line x1="830" y1="135" x2="853" y2="135" stroke="#687B91" stroke-width="3"/>
+<text x="863" y="140" font-size="14">GD + Wolfe</text>
+<circle cx="128.03571428571428" cy="527.0833333333334" r="4.5" fill="#16806A"/>
+<line x1="128.03571428571428" y1="527.0833333333334" x2="339.3452380952381" y2="403.3942007526207" stroke="#16806A" stroke-width="2.4"/>
+<circle cx="339.3452380952381" cy="403.3942007526207" r="4.5" fill="#16806A"/>
+<line x1="339.3452380952381" y1="403.3942007526207" x2="550.6547619047619" y2="380.11199275951395" stroke="#16806A" stroke-width="2.4"/>
+<circle cx="550.6547619047619" cy="380.11199275951395" r="4.5" fill="#16806A"/>
+<line x1="550.6547619047619" y1="380.11199275951395" x2="761.9642857142857" y2="366.23243240044167" stroke="#16806A" stroke-width="2.4"/>
+<circle cx="761.9642857142857" cy="366.23243240044167" r="4.5" fill="#16806A"/>
+<line x1="830" y1="165" x2="853" y2="165" stroke="#16806A" stroke-width="3"/>
+<text x="863" y="170" font-size="14">BFGS</text>
+<circle cx="128.03571428571428" cy="527.0833333333334" r="4.5" fill="#B47913"/>
+<line x1="128.03571428571428" y1="527.0833333333334" x2="339.3452380952381" y2="418.9625390484849" stroke="#B47913" stroke-width="2.4"/>
+<circle cx="339.3452380952381" cy="418.9625390484849" r="4.5" fill="#B47913"/>
+<line x1="339.3452380952381" y1="418.9625390484849" x2="550.6547619047619" y2="371.595617135423" stroke="#B47913" stroke-width="2.4"/>
+<circle cx="550.6547619047619" cy="371.595617135423" r="4.5" fill="#B47913"/>
+<line x1="550.6547619047619" y1="371.595617135423" x2="761.9642857142857" y2="320.93781730131286" stroke="#B47913" stroke-width="2.4"/>
+<circle cx="761.9642857142857" cy="320.93781730131286" r="4.5" fill="#B47913"/>
+<line x1="830" y1="195" x2="853" y2="195" stroke="#B47913" stroke-width="3"/>
+<text x="863" y="200" font-size="14">L-BFGS m=1</text>
+<circle cx="128.03571428571428" cy="527.0833333333334" r="4.5" fill="#1F78AC"/>
+<line x1="128.03571428571428" y1="527.0833333333334" x2="339.3452380952381" y2="422.9776678619801" stroke="#1F78AC" stroke-width="2.4"/>
+<circle cx="339.3452380952381" cy="422.9776678619801" r="4.5" fill="#1F78AC"/>
+<line x1="339.3452380952381" y1="422.9776678619801" x2="550.6547619047619" y2="378.25527123817244" stroke="#1F78AC" stroke-width="2.4"/>
+<circle cx="550.6547619047619" cy="378.25527123817244" r="4.5" fill="#1F78AC"/>
+<line x1="550.6547619047619" y1="378.25527123817244" x2="761.9642857142857" y2="337.574070996371" stroke="#1F78AC" stroke-width="2.4"/>
+<circle cx="761.9642857142857" cy="337.574070996371" r="4.5" fill="#1F78AC"/>
+<line x1="830" y1="225" x2="853" y2="225" stroke="#1F78AC" stroke-width="3"/>
+<text x="863" y="230" font-size="14">L-BFGS m=5</text>
+<circle cx="128.03571428571428" cy="527.0833333333334" r="4.5" fill="#C34D56"/>
+<line x1="128.03571428571428" y1="527.0833333333334" x2="339.3452380952381" y2="425.90108285233214" stroke="#C34D56" stroke-width="2.4"/>
+<circle cx="339.3452380952381" cy="425.90108285233214" r="4.5" fill="#C34D56"/>
+<line x1="339.3452380952381" y1="425.90108285233214" x2="550.6547619047619" y2="384.1101510199436" stroke="#C34D56" stroke-width="2.4"/>
+<circle cx="550.6547619047619" cy="384.1101510199436" r="4.5" fill="#C34D56"/>
+<line x1="550.6547619047619" y1="384.1101510199436" x2="761.9642857142857" y2="342.7493478657628" stroke="#C34D56" stroke-width="2.4"/>
+<circle cx="761.9642857142857" cy="342.7493478657628" r="4.5" fill="#C34D56"/>
+<line x1="830" y1="255" x2="853" y2="255" stroke="#C34D56" stroke-width="3"/>
+<text x="863" y="260" font-size="14">L-BFGS m=10</text>
+<text x="90" y="665" font-size="13" fill="#53616C">Circle: known minimum reached. Cross: not reached within this run. Errors without values are omitted.</text>
+</g></svg>

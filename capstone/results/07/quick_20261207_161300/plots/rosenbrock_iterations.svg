@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700">
+<rect width="1120" height="700" fill="white"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#20262B">
+<text x="90" y="40" font-size="25" font-weight="bold">Chained Rosenbrock: updates versus dimension</text>
+<text x="90" y="70" font-size="15" fill="#53616C">Start: alternating -1.2 and 1; known minimum: all coordinates equal to 1</text>
+<line x1="128.03571428571425" y1="110" x2="128.03571428571425" y2="565" stroke="#EDF0F2"/>
+<text x="128.03571428571425" y="590" font-size="13" text-anchor="middle">2</text>
+<line x1="761.9642857142857" y1="110" x2="761.9642857142857" y2="565" stroke="#EDF0F2"/>
+<text x="761.9642857142857" y="590" font-size="13" text-anchor="middle">10</text>
+<line x1="90" y1="435.7779716807852" x2="800" y2="435.7779716807852" stroke="#E1E5E8"/>
+<text x="80" y="439.7779716807852" font-size="13" text-anchor="end">100</text>
+<line x1="90" y1="240.89802929667087" x2="800" y2="240.89802929667087" stroke="#E1E5E8"/>
+<text x="80" y="244.89802929667087" font-size="13" text-anchor="end">1000</text>
+<path d="M90 110 V565 H800" fill="none" stroke="#56616A"/>
+<text x="445" y="625" text-anchor="middle" font-size="17">Dimension n (log scale)</text>
+<text transform="translate(24 337) rotate(-90)" text-anchor="middle" font-size="17">Completed updates (log scale)</text>
+<path d="M123.03571428571425 142.91666666666669 L133.03571428571425 152.91666666666669 M123.03571428571425 152.91666666666669 L133.03571428571425 142.91666666666669" stroke="#687B91" stroke-width="2.5"/>
+<path d="M756.9642857142857 142.91666666666669 L766.9642857142857 152.91666666666669 M756.9642857142857 152.91666666666669 L766.9642857142857 142.91666666666669" stroke="#687B91" stroke-width="2.5"/>
+<line x1="830" y1="135" x2="853" y2="135" stroke="#687B91" stroke-width="3"/>
+<text x="863" y="140" font-size="14">GD + Wolfe</text>
+<circle cx="128.03571428571425" cy="527.0833333333334" r="4.5" fill="#16806A"/>
+<line x1="128.03571428571425" y1="527.0833333333334" x2="761.9642857142857" y2="453.61240592899725" stroke="#16806A" stroke-width="2.4"/>
+<circle cx="761.9642857142857" cy="453.61240592899725" r="4.5" fill="#16806A"/>
+<line x1="830" y1="165" x2="853" y2="165" stroke="#16806A" stroke-width="3"/>
+<text x="863" y="170" font-size="14">BFGS</text>
+<circle cx="128.03571428571425" cy="497.8976609754623" r="4.5" fill="#B47913"/>
+<line x1="128.03571428571425" y1="497.8976609754623" x2="761.9642857142857" y2="393.39471316290917" stroke="#B47913" stroke-width="2.4"/>
+<circle cx="761.9642857142857" cy="393.39471316290917" r="4.5" fill="#B47913"/>
+<line x1="830" y1="195" x2="853" y2="195" stroke="#B47913" stroke-width="3"/>
+<text x="863" y="200" font-size="14">L-BFGS m=1</text>
+<circle cx="128.03571428571425" cy="524.62996492888" r="4.5" fill="#1F78AC"/>
+<line x1="128.03571428571425" y1="524.62996492888" x2="761.9642857142857" y2="455.72839823179817" stroke="#1F78AC" stroke-width="2.4"/>
+<circle cx="761.9642857142857" cy="455.72839823179817" r="4.5" fill="#1F78AC"/>
+<line x1="830" y1="225" x2="853" y2="225" stroke="#1F78AC" stroke-width="3"/>
+<text x="863" y="230" font-size="14">L-BFGS m=5</text>
+<circle cx="128.03571428571425" cy="527.0833333333334" r="4.5" fill="#C34D56"/>
+<line x1="128.03571428571425" y1="527.0833333333334" x2="761.9642857142857" y2="464.7647361125298" stroke="#C34D56" stroke-width="2.4"/>
+<circle cx="761.9642857142857" cy="464.7647361125298" r="4.5" fill="#C34D56"/>
+<line x1="830" y1="255" x2="853" y2="255" stroke="#C34D56" stroke-width="3"/>
+<text x="863" y="260" font-size="14">L-BFGS m=10</text>
+<text x="90" y="665" font-size="13" fill="#53616C">Circle: known minimum reached. Cross: not reached within this run. Errors without values are omitted.</text>
+</g></svg>
