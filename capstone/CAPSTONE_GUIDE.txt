@@ -7,7 +7,6 @@ results/07/: benchmark runs, CSV files, settings, and generated plots.
 results/08/: reviewed benchmark data and report figures, when installed.
 results/09/: comparisons with the published paper.
 results/figures/: teaching figures. results/examples/: sample console output.
-notes/: detailed explanations retained for reference.
 visualizations/: Julia environment for the interactive windows.
 opts/: proposal and reference papers.
 
@@ -36,7 +35,7 @@ WHAT EACH SCRIPT DOES
 09_paper_reproduction.jl       Runs Wood comparisons and quadratic checks.
 09_paper_reproduction_tests.jl Checks the paper comparisons and saved output.
 
-08 is the results review in notes/08_results_discussion.md; it is not a solver.
+08 contains reviewed data and figures in results/08/; it is not a solver.
 Files defining reusable algorithms are loaded by the demonstrations and tests.
 
 HOW TO RUN
@@ -81,9 +80,10 @@ the verified minimum in 15/15 cases, L-BFGS in 75/75, and gradient descent in
 More L-BFGS history often reduced updates but did not always reduce runtime.
 At n=1,000, stored curvature data used about 8.000 MB for BFGS and 0.146 MB
 for L-BFGS with m=5. This measures retained curvature data, not peak memory.
-The additional Linux paper checks reproduced Wood's decreasing evaluation
+Paper checks on Linux and Apple M3 reproduced Wood's decreasing evaluation
 trend, not the exact published counts. All nine exact-line-search quadratic
 checks passed. Their assumptions differ from the Wolfe-search benchmarks.
+Saved Mac comparison: results/09/paper_20261209_031714/.
 
 The accompanying report explains the comparisons and limitations. Saved
 results describe particular runs; new runs may have different timings.
