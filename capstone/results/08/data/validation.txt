@@ -1,0 +1,22 @@
+Capstone 08 review of uploaded full_20261207_161320 results
+Input data: user Mac run, Apple M3, Julia 1.12.7; no optimization rerun in this review.
+105 unique expected cases; 101 successful targets; 4 GD update-budget limits; 0 recorded exceptions.
+All scalar success thresholds, iteration limits, call-count lower bounds and timing ordering checked.
+All 105 console rows match the corresponding CSV rows on checked numerical identifiers.
+63 passing tests reported in the supplied terminal transcript.
+Every summary row reports repeat_consistent=true and max_compile_seconds=0.0.
+Source data SHA-256:
+summary.csv d7ac693e4c7ceb02d5019e1cb71455521b9745162ea94db72e717419cd1eddd2
+metadata.txt cfd3d9e461068f18b529a33be89bcd5ef01fa77717aff4542a7398b793cf7acd
+Pasted text.txt 3a5aca1b119517dc03e2dffb22bf9a0cfa3e018bd3f7f63d506a3d31db55febd
+Delivered source hash checks:
+02_gradient_descent.jl MATCH df27c2a9dc69dcc01b122ae9e38f9cf1a7e25259bb01dc20c435ac76a645565d
+03_line_search.jl MATCH 81f31f2b9aeb44dc21242893001e6ce37d5b5e4b8c8086a346d27080a75973e6
+03_gradient_descent_linesearch.jl MATCH 8ea2642a452298a26dace72459945636fda5237f8a09ba292b66713e707f13d1
+04_wolfe_line_search.jl MATCH d1f2eb97377f91fe6184c0e312b77bb99831a1d986ee3d34f7a49bbb91c0e3b6
+04_gradient_descent_wolfe.jl MATCH 94d2f222be950844a97f8ac086f47ed6fa6c13a431527fd43b0b19dcebe096a8
+05_bfgs.jl MATCH 0214f68a4cf91c553e2146c58b285ee91c23c1220b0cbd81e711231650532af5
+06_lbfgs.jl MATCH 55a0719afdd376194d8e90168232f6169ca65e200b5e3c243666432c126a475d
+07_benchmark_problems.jl MATCH 5f821735da4f1c66ed1a45409f21ac6dfd43d5afd5f590ea8fcd89ac3aab5cf4
+07_run_experiments.jl MATCH cc3e62ad32d6ad6e5543b5d07e93af8ac1535c7c2ffc2b3807c98ddc282b38f1
+07_plot_results.jl MATCH 7d03ba07e70c2da0c248c4f6ef488647c24d3858271f35ccdca60f9629491ec6

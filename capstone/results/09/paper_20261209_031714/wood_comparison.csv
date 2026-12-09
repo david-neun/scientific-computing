@@ -1,0 +1,8 @@
+problem,method,m,base_scaling,paper_f_calls,updates,f_calls,g_calls,difference_from_paper,status,f_final,gradient_norm,solution_error_inf,known_minimum_reached,retained_pairs,callback_counts_match,all_steps_strong_wolfe
+Wood,BFGS,0,identity_initial_matrix,45,28,65,30,20,converged,2.09184596591535e-19,7.661862993861253e-9,4.0360093045421763e-10,true,0,true,true
+Wood,LBFGS_current,3,newest_pair_each_iteration,74,64,88,67,14,converged,1.9043074857413512e-18,7.2994321098396196e-9,1.4260110869912523e-9,true,3,true,true
+Wood,LBFGS_current,4,newest_pair_each_iteration,67,37,59,40,-8,converged,2.819925961146651e-20,6.155642550188951e-9,5.138611758326306e-11,true,4,true,true
+Wood,LBFGS_current,8,newest_pair_each_iteration,56,31,50,32,-6,converged,6.589103503014689e-22,9.604684344461667e-10,5.907718758635383e-12,true,8,true,true
+Wood,SQN_once,3,first_pair_once,74,2351,2363,2352,2289,converged,8.94005681119995e-18,9.470187235947749e-9,3.1752465101675398e-9,true,3,true,true
+Wood,SQN_once,4,first_pair_once,67,600,612,601,545,converged,6.881350547475553e-18,9.482007317585737e-9,2.793222986241517e-9,true,4,true,true
+Wood,SQN_once,8,first_pair_once,56,96,109,98,53,converged,1.1855006248040268e-19,7.213926711604404e-9,2.411383315248372e-10,true,8,true,true

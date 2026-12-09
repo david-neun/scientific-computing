@@ -1,0 +1,20 @@
+UTC timestamp: 2026-12-09T03:17:14.677
+Julia: 1.12.7; platform: arm64-apple-darwin25.5.0
+Julia threads: 1; BLAS threads: 1
+CPU: apple-m3; BLAS: LBTConfig([ILP64] libopenblas64_.dylib)
+Source: https://courses.grainger.illinois.edu/ece544na/fa2014/nocedal80.pdf; Table I p. 780; settings p. 781; theorem p. 778.
+Wood definition and start: https://ceres-solver.googlesource.com/ceres-solver/+/refs/tags/2.1.0/examples/more_garbow_hillstrom.cc; TestProblem14.
+Wood: x0=[-3,-1,-3,-1]; norm(gradient)<=1e-8; maxiter=20000; Float64.
+Wolfe: c1=1e-4; c2=0.9; alpha0=1; alpha_max=1024; growth=2; bracket=20; zoom=50.
+Current search: bisection; first trial may be accepted. Paper: safeguarded cubic; >=2 trials for SQN.
+Current L-BFGS: newest-pair scaling. SQN_once: first-pair scaling retained thereafter.
+Counts include initial f/g callbacks; independent verification is excluded.
+No historical count is used to choose steps, parameters, stopping, or expected measured counts.
+Quadratics: A=Q*diag(1:n)*Q'; Q=I-2vv'; v=(1:n)/norm(1:n); x0=Q*ones(n).
+Quadratic-only driver: fixed H0=I; analytic exact line minimizer; relative gradient threshold 1e-12.
+These additional runs are separate from the 105-case Mac M3 experiment; no runtime comparison is made.
+SHA256 04_wolfe_line_search.jl d1f2eb97377f91fe6184c0e312b77bb99831a1d986ee3d34f7a49bbb91c0e3b6
+SHA256 05_bfgs.jl 0214f68a4cf91c553e2146c58b285ee91c23c1220b0cbd81e711231650532af5
+SHA256 06_lbfgs.jl 55a0719afdd376194d8e90168232f6169ca65e200b5e3c243666432c126a475d
+SHA256 09_paper_reproduction.jl 38b8a7ef1182a3f09a2529b3646fcc7ec8455fa537f3c1165155c0a7e1051a4c
+SHA256 09_paper_reproduction_tests.jl 18141f9b0690e937db7a1837d927fc8a2347c84cd8766039ce2d5ca7d8a4e34a

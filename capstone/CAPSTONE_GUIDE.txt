@@ -1,0 +1,89 @@
+L-BFGS CAPSTONE — QUICK GUIDE
+David Cortes | Scientific Computing
+
+ORGANIZATION
+Numbered .jl files: algorithms, demonstrations, and tests.
+results/07/: benchmark runs, CSV files, settings, and generated plots.
+results/08/: reviewed benchmark data and report figures, when installed.
+results/09/: comparisons with the published paper.
+results/figures/: teaching figures. results/examples/: sample console output.
+notes/: detailed explanations retained for reference.
+visualizations/: Julia environment for the interactive windows.
+opts/: proposal and reference papers.
+
+WHAT EACH SCRIPT DOES
+01_quadratic.jl                 Defines the quadratic and one descent step.
+01_quadratic_interactive.jl     Interactive surface, contours, and step size.
+02_gradient_descent.jl          Fixed-step solver and quadratic demonstration.
+02_gradient_descent_interactive.jl  Displays the full descent trajectory.
+02_gradient_descent_tests.jl    Checks fixed-step descent and error handling.
+03_line_search.jl               Reusable Armijo backtracking search.
+03_gradient_descent_linesearch.jl  Demonstrates descent with Armijo search.
+03_line_search_tests.jl         Checks Armijo search and its descent solver.
+04_wolfe_line_search.jl         Strong Wolfe search with bracketing and zoom.
+04_gradient_descent_wolfe.jl    Demonstrates and compares Wolfe descent.
+04_wolfe_line_search_tests.jl   Checks Wolfe conditions and the solver.
+05_bfgs.jl                     Full inverse-BFGS update and solver.
+05_bfgs_demo.jl                Compares BFGS with gradient descent.
+05_bfgs_tests.jl               Checks updates, line searches, and solutions.
+06_lbfgs.jl                    Limited history, two-loop recursion, and solver.
+06_lbfgs_demo.jl               Compares BFGS and different L-BFGS histories.
+06_lbfgs_tests.jl              Checks recursion, safeguards, and memory limits.
+07_benchmark_problems.jl       Controlled quadratics and chained Rosenbrock.
+07_run_experiments.jl          Runs benchmarks and saves measurements/plots.
+07_plot_results.jl             Creates SVG charts from a saved summary.csv.
+07_experiment_tests.jl         Checks benchmark definitions and output tools.
+09_paper_reproduction.jl       Runs Wood comparisons and quadratic checks.
+09_paper_reproduction_tests.jl Checks the paper comparisons and saved output.
+
+08 is the results review in notes/08_results_discussion.md; it is not a solver.
+Files defining reusable algorithms are loaded by the demonstrations and tests.
+
+HOW TO RUN
+Julia 1.12.7 was used for the recorded results. Core calculations use Julia
+standard libraries; the interactive windows also need GLMakie.
+Start in the scientific-computing repository folder, then enter:
+
+  cd capstone
+
+All commands below run from this capstone folder.
+
+Demonstrations (run any one):
+  julia 01_quadratic.jl
+  julia 02_gradient_descent.jl
+  julia 03_gradient_descent_linesearch.jl
+  julia 04_gradient_descent_wolfe.jl
+  julia 05_bfgs_demo.jl
+  julia 06_lbfgs_demo.jl
+
+All tests, stopping at the first failed suite (Mac/Linux terminal):
+  for file in *_tests.jl; do julia "$file" || break; done
+
+Benchmarks — quick check, full study, and paper comparison:
+  julia 07_run_experiments.jl --quick
+  julia 07_run_experiments.jl --full
+  julia 09_paper_reproduction.jl
+
+Each runner prints the new results directory. To redraw charts from a saved
+07 run, replace RUN_FOLDER with that directory's name:
+  julia 07_plot_results.jl "results/07/RUN_FOLDER/summary.csv"
+
+Interactive plots — install the saved environment, then open either window:
+  julia --project=visualizations -e 'using Pkg; Pkg.instantiate()'
+  julia --project=visualizations -i 01_quadratic_interactive.jl
+  julia --project=visualizations -i 02_gradient_descent_interactive.jl
+Drag the 3D plot to rotate it. Enter exit() to leave Julia afterward.
+
+RECORDED RESULTS AT A GLANCE
+The full Apple M3 run (full_20261207_161320) contained 105 cases. BFGS reached
+the verified minimum in 15/15 cases, L-BFGS in 75/75, and gradient descent in
+11/15; four gradient-descent cases reached the 20,000-update limit.
+More L-BFGS history often reduced updates but did not always reduce runtime.
+At n=1,000, stored curvature data used about 8.000 MB for BFGS and 0.146 MB
+for L-BFGS with m=5. This measures retained curvature data, not peak memory.
+The additional Linux paper checks reproduced Wood's decreasing evaluation
+trend, not the exact published counts. All nine exact-line-search quadratic
+checks passed. Their assumptions differ from the Wolfe-search benchmarks.
+
+The accompanying report explains the comparisons and limitations. Saved
+results describe particular runs; new runs may have different timings.

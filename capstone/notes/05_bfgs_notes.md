@@ -185,7 +185,7 @@ finite-termination result requires exact line searches and exact arithmetic.
 Our Wolfe search accepts a range of suitable steps; it is not an exact line
 minimizer.
 
-![Quadratic paths and gradient convergence](05_bfgs_comparison.png)
+![Quadratic paths and gradient convergence](../results/figures/05_bfgs_comparison.png)
 
 The left panel shows the accepted iterates on the quadratic's contours.
 Straight segments connect successive iterates; they are not continuous

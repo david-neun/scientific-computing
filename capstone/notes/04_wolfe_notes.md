@@ -100,7 +100,7 @@ $$\begin{aligned}
 Numerically this is approximately $[0.0115962,\;0.2203274]$; both tests hold
 throughout this interval for this particular quadratic and direction.
 
-![Strong Wolfe conditions](04_wolfe_conditions.png)
+![Strong Wolfe conditions](../results/figures/04_wolfe_conditions.png)
 
 In the left panel, the green area below the dashed Armijo bound contains
 objective values that pass sufficient decrease. In the right panel, the

@@ -198,7 +198,7 @@ On the additional two-dimensional Rosenbrock check, from (-1.2,1):
 Both reached points close to (1,1). L-BFGS retained only five pairs after
 35 updates. The full extended-Rosenbrock benchmark is still a separate task.
 
-![Convergence and bounded pair history](06_lbfgs_comparison.png)
+![Convergence and bounded pair history](../results/figures/06_lbfgs_comparison.png)
 
 The left panel compares gradient norms on the quadratic. The right panel
 shows the retained pair count during the Rosenbrock run. Once five pairs

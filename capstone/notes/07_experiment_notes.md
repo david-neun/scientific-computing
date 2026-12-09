@@ -267,7 +267,7 @@ The included preview uses the quick quadratic at \(n=20\):
 | 100 | 564 | 27 | 94 | 75 | 63 |
 | 1,000 | 3,000; target not reached | 28 | 326 | 225 | 181 |
 
-![Example convergence comparison from the validation machine](07_experiment_preview.png)
+![Example convergence comparison from the validation machine](../results/figures/07_experiment_preview.png)
 
 At dimension 200 and \(\kappa=100\), the full validation run took 84 updates for L-BFGS with \(m=10\), but 85 with \(m=20\). This is a concrete reminder to measure the effect of history size instead of assuming that more history always improves convergence.
 

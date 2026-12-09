@@ -78,7 +78,7 @@ Since $1.6015625\le6.4989375$, the trial passes.
 do not become iterates. Only after accepting $(1.75,-0.125)$ do we recompute
 the gradient and begin the next search.
 
-![Armijo backtracking trials](03_armijo_first_step.png)
+![Armijo backtracking trials](../results/figures/03_armijo_first_step.png)
 
 The dashed curve is the maximum acceptable objective for each alpha. A trial
 on or below it passes. The right panel magnifies the region near acceptance.
